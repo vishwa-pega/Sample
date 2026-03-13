@@ -1,0 +1,50 @@
+*{
+  padding: 0px;
+  margin:0px;
+}
+
+body{
+  background-color:black;
+  color:white;
+}
+#head{
+  width: 100%;
+  height: 60px; 
+  display: flex;
+  
+}
+#headicon{
+  width: 25%;
+  height: 60px;
+}
+#headtext{
+  width: 50%;
+  height: 60px;
+}
+#headicon2{
+  width: 25%;
+  height: 60px;
+}
+#headicon .icon1{
+  width: 25px;
+  height: 25px;
+  margin-top: 15px;
+  margin-left: 33px;
+  filter:invert(100%);
+}
+#headicon2 .icon2{
+  width: 30px;
+  height: 30px;
+ margin-top: 15px;
+  margin-left: 35px;
+  filter: invert(100%);
+}
+#headtext .headtext{
+  margin-top: 15px;
+  margin-left: 35px;}
+  
+#storyPicture{
+  width:100%;
+  height:100px ;
+}
+
